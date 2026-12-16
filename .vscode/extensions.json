@@ -1,6 +1,11 @@
 {
 	"recommendations": [
 		"svelte.svelte-vscode",
+		"biomejs.biome",
 		"bradlc.vscode-tailwindcss"
+	],
+	"unwantedRecommendations": [
+		"dbaeumer.vscode-eslint",
+		"esbenp.prettier-vscode"
 	]
 }
